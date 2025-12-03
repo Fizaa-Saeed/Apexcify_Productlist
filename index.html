@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tulip Torque</title>
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">Tulip Torque🏎️</div>
+        <nav class="nav">
+            <a href="#" class="nav-link" data-section="home">The Garage</a>
+            <a href="#" class="nav-link" data-section="about">About Us</a>
+            <a href="#" class="nav-link" data-section="contact">Inquire</a>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        
+        <section id="home-section" class="content-section active-section">
+            <h2 class="page-title">The Current Collection</h2>
+            <p class="page-subtitle">The perfect combination of performance and natural beauty.</p>
+
+            <div class="product-listing">
+                <div class="product-grid" id="productGrid">
+                    </div>
+
+                <div class="pagination-controls">
+                    <button id="prevButton" class="nav-button" disabled>PREVIOUS</button>
+                    <button id="nextButton" class="nav-button">NEXT</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="about-section" class="content-section hidden-section">
+            <h1 class="page-title">Our Vision</h1>
+            <div class="static-content">
+                <p><strong>Tulip Torque 🏎️</strong> is a concept created by Fiza Saeed during her internship at Apexcify Technologies. It presents a premium collection of high-performance luxury vehicles with a unique blend of botanical and lifestyle elements.</p>
+                <p>Each Porsche purchase includes complimentary fresh tulips and a cup of artisanal coffee, offering an experience of refined luxury and modern minimalism.</p>
+                <p class="reference-note">
+                    — Design by Fiza Saeed.
+                </p>
+            </div>
+        </section>
+
+        <section id="contact-section" class="content-section hidden-section">
+            <h1 class="page-title">Inquire with Tulip Torque</h1>
+            <div class="static-content contact-details">
+                <p>Our team is available to assist you with vehicle specifications, customizations, and delivery details.</p>
+            
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" required></textarea>
+                    <button type="submit" class="nav-button">SEND MESSAGE</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 Tulip Torque 🏎️. Precision. Performance. Poise.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
